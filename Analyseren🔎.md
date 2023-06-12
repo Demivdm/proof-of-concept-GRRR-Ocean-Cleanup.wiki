@@ -41,4 +41,4 @@ The Ocean cleanup is een klant van GRRR.
 
 ## Mindmap
 
-Na de briefing ben ik begonnen met het maken van een mindmap. Ik heb een vel papier gepakt en hier al mijn ideeen over het project opgezet. Vervolgens ben ik doorgegaan naar de ontwerpfase.
+Na de briefing ben ik begonnen met het maken van een mindmap. Ik heb een vel papier gepakt en hier al mijn ideeen over het project opgezet. Vervolgens ben ik doorgegaan naar de ontwerpfase. Hieronder de mindmap:
