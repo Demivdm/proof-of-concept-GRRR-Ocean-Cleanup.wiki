@@ -1,0 +1,3 @@
+# Analyseren
+
+Voor deze fase ben ik begonnen met een meeting met de opdrachtgever. Deze meeting vond online plaats op 5 juni. Ter voorbereiding heb ik de site van GRRR doorgekeken en de site van de Ocean Cleanup zelf. Vervolgens heb ik een debriefing gemaakt en de punten die al bekend waren ingevuld. Daarna heb ik een lijstje gemaakt met vragen over de punten die nog onbekend waren. Na de meeting heb ik de debriefing compleet gemaakt. Hieronder de debriefing:
