@@ -7,3 +7,7 @@ homepage^
 
 Interceptor pagina^
 ![image](https://github.com/Demivdm/proof-of-concept-GRRR-Ocean-Cleanup/assets/112861166/f362e8d4-d600-44a5-86b6-0a14e7f5ce58)
+
+Vervolgens heb ik wat alle elementen gepositioneerd op de juiste plek. En dat zag er zo uit:
+
+![no styling mobile screenshot](https://github.com/Demivdm/proof-of-concept-GRRR-Ocean-Cleanup/assets/112861166/f4f57ff1-72dd-4dc2-a4d8-11fa237a994e)
