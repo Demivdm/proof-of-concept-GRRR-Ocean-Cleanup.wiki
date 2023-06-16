@@ -13,3 +13,9 @@ Here are a few considerations regarding performance with Chart.js:
 Overall, Chart.js is designed to be performant, and it provides options for optimizing and improving performance in different scenarios. By understanding the specific requirements of your project and implementing appropriate optimizations, you can effectively utilize Chart.js while maintaining good performance.
 
 https://www.smashingmagazine.com/2014/09/balancing-line-length-font-size-responsive-web-design/#:~:text=While%20there%20is%20no%20perfect,float%20away%20from%20each%20other.
+
+https://www.editorx.com/shaping-design/article/font-size#:~:text=Optimal%20font%20sizes%20for%20desktop,our%20sizing%20rules%20mentioned%20above).
+
+Voor het maken van de grafiek
+
+https://alistapart.com/article/accessibledatavisualization/
