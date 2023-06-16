@@ -19,3 +19,7 @@ https://www.editorx.com/shaping-design/article/font-size#:~:text=Optimal%20font%
 Voor het maken van de grafiek
 
 https://alistapart.com/article/accessibledatavisualization/
+
+Voor het maken van een fallback
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript
