@@ -12,6 +12,6 @@ Vervolgens heb ik wat alle elementen gepositioneerd op de juiste plek. En dat za
 
 ![no styling mobile screenshot](https://github.com/Demivdm/proof-of-concept-GRRR-Ocean-Cleanup/assets/112861166/f4f57ff1-72dd-4dc2-a4d8-11fa237a994e)
 
-##Performace
+## Performace
 
 ![tinified images](https://github.com/Demivdm/proof-of-concept-GRRR-Ocean-Cleanup/assets/112861166/c8150762-c8ec-4eff-ba2b-e2bb027ff0c5)
