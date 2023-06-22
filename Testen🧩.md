@@ -8,3 +8,5 @@ let op de afbeelding grootte, voor onder andere telefoon. Presenteer (ook) op mo
 
 tip: er zijn css tricks om de afbeeldingen kleiner in te laden.
 Grid kan helpen om veel informatie op een overzichtelijke manier te laten zien. Gebruik mockup data voor ontbrekende content, soms vind de klant het lastig om door ontbrekende data heen te kijken naar de website zelf.
+
+Elementen die je niet hebt hoef je niet altijd tijdens de presentatie uit te lichten. Focus liever op wat je wel hebt.
