@@ -1,0 +1,9 @@
+# Testen
+
+feedback opdrachtgever
+
+in code kan je ook volgorde toepassen. deel het in kleine stappen op. Positief presenteren, design presenteren. Toelichten wat er nog mag komen.
+
+let op de afbeelding grootte, voor onder andere telefoon. Presenteer (ook) op mobiel vooral als mobiel het er beste uit ziet. Super leuk idee en fijn dat ik op toegankelijkheid heb gefocust, en echt rekening heb gehouden met wie de gebruiker is.
+
+tip: er zijn css tricks om de afbeeldingen kleiner in te laden.
