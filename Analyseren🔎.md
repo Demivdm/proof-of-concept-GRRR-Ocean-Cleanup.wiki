@@ -42,3 +42,7 @@ The Ocean cleanup is een klant van GRRR.
 ## Mindmap
 
 Na de briefing ben ik begonnen met het maken van een mindmap. Ik heb een vel papier gepakt en hier al mijn ideeen over het project opgezet. Vervolgens ben ik doorgegaan naar de ontwerpfase. Hieronder de mindmap:
+
+![WhatsApp Image 2023-06-22 at 21 12 01 (1)](https://github.com/Demivdm/proof-of-concept-GRRR-Ocean-Cleanup/assets/112861166/feacc23c-31c8-4d86-8daf-6ec825c0f48f)
+
+
