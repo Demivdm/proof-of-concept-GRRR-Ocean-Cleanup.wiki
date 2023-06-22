@@ -23,3 +23,7 @@ https://alistapart.com/article/accessibledatavisualization/
 Voor het maken van een fallback
 
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript
+
+Voor best-practices
+
+https://medium.com/before-semicolon/50-css-best-practices-guidelines-to-write-better-css-c60807e9eee2
