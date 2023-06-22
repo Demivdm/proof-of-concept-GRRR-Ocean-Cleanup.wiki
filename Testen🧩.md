@@ -7,3 +7,4 @@ in code kan je ook volgorde toepassen. deel het in kleine stappen op. Positief p
 let op de afbeelding grootte, voor onder andere telefoon. Presenteer (ook) op mobiel vooral als mobiel het er beste uit ziet. Super leuk idee en fijn dat ik op toegankelijkheid heb gefocust, en echt rekening heb gehouden met wie de gebruiker is.
 
 tip: er zijn css tricks om de afbeeldingen kleiner in te laden.
+Grid kan helpen om veel informatie op een overzichtelijke manier te laten zien. Gebruik mockup data voor ontbrekende content, soms vind de klant het lastig om door ontbrekende data heen te kijken naar de website zelf.
