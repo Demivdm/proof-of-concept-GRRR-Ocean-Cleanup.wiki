@@ -1,5 +1,11 @@
 # Testen
 
+## Lighthouse test
+
+De website heeft goed gescoord op de lighthouse test. Om de 100% te halen zou ik nog iets aan het contrast kunnen doen. 
+
+![image](https://github.com/Demivdm/proof-of-concept-GRRR-Ocean-Cleanup/assets/112861166/a42093ae-2755-4ee6-82e7-1fcc868f10dd)
+
 ## Feedback opdrachtgever
 
 In code kan je ook volgorde toepassen. deel het in kleine stappen op. Positief presenteren, design presenteren. Toelichten wat er nog mag komen.
